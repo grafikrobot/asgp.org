@@ -22,6 +22,7 @@ a_images/Cristaeveningb.jpg -text
 a_images/Cristamorninga.jpg -text
 a_images/Cristamorningb.jpg -text
 a_images/Cristapearl.gif -text
+a_images/Cristapearl.ico -text
 a_images/Cristastilifea.jpg -text
 a_images/Cristastilifeb.jpg -text
 a_images/Cristawastumpa.jpg -text
@@ -51,7 +52,9 @@ a_images/bafrica.jpeg -text
 a_images/bafrica.jpg -text
 a_images/bafrica2.jpeg -text
 a_images/blue1.gif -text
+a_images/blue1.ico -text
 a_images/blue3.gif -text
+a_images/blue3.ico -text
 a_images/boomerang1.gif -text
 a_images/boomerang2.gif -text
 a_images/boomerang3.gif -text
@@ -103,7 +106,9 @@ a_images/candy-9.jpg -text
 a_images/cannot-tell-which-is-which.jpg -text
 a_images/caveback.jpeg -text
 a_images/coffee.gif -text
+a_images/coffee.ico -text
 a_images/coral2.gif -text
+a_images/coral2.ico -text
 a_images/crow.gif -text
 a_images/dbutton.gif -text
 a_images/dschdr-sliver.jpg -text
@@ -135,7 +140,9 @@ a_images/face8.jpg -text
 a_images/face9.jpg -text
 a_images/favicon.ico -text
 a_images/fbutton.gif -text
+a_images/fbutton.ico -text
 a_images/freckled.gif -text
+a_images/freckled.ico -text
 a_images/grayE.gif -text
 a_images/grayN.gif -text
 a_images/grayNE.gif -text
@@ -147,7 +154,9 @@ a_images/grayW.gif -text
 a_images/green-face.gif -text
 a_images/green-is-for-starboard.jpg -text
 a_images/green-jade.gif -text
+a_images/green-jade.ico -text
 a_images/green1.gif -text
+a_images/green1.ico -text
 a_images/green_pearl.gif -text
 a_images/gunslinger.gif -text
 a_images/hbutton.gif -text
@@ -176,6 +185,7 @@ a_images/itile9.gif -text
 a_images/itotal.jpg -text
 a_images/jarPebble.gif -text
 a_images/jarPebble2.gif -text
+a_images/jarPebble2.ico -text
 a_images/just-a-pretty-color.jpg -text
 a_images/katja-eight.jpg -text
 a_images/katja-five.jpg -text
@@ -265,6 +275,7 @@ a_images/piece5.gif -text
 a_images/piece6.gif -text
 a_images/poppy.gif -text
 a_images/pretty1.gif -text
+a_images/pretty1.ico -text
 a_images/prettyprettypretty.jpg -text
 a_images/r.gif -text
 a_images/really-sharp-tips-in-loop.gif -text
@@ -272,13 +283,16 @@ a_images/red-dragon.gif -text
 a_images/red-is-for-port.jpg -text
 a_images/red-new-room.gif -text
 a_images/red1.gif -text
+a_images/red1.ico -text
 a_images/redred.gif -text
+a_images/redred.ico -text
 a_images/rhododen.gif -text
 a_images/roundish-tips.gif -text
 a_images/sharp-tips.gif -text
 a_images/silo-sliver.jpg -text
 a_images/silo.jpg -text
 a_images/silver1.gif -text
+a_images/silver1.ico -text
 a_images/south.gif -text
 a_images/space-button-bottom-L.GIF -text
 a_images/space-button-bottom-R.GIF -text
@@ -293,6 +307,7 @@ a_images/surferdoghead.gif -text
 a_images/surfergrasshopper.gif -text
 a_images/surferpearl-old.gif -text
 a_images/surferpearl.gif -text
+a_images/surferpearl.ico -text
 a_images/surfertail.gif -text
 a_images/surfertip.gif -text
 a_images/surfervortex.gif -text
@@ -309,6 +324,7 @@ a_images/welcome22.gif -text
 a_images/welcome22bis.gif -text
 a_images/welcome3.gif -text
 a_images/white1.gif -text
+a_images/white1.ico -text
 a_images/wild1.gif -text
 a_images/wild2.gif -text
 a_images/wild3.gif -text
