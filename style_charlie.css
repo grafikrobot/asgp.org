@@ -1,0 +1,26 @@
+/* Stylesheet, charlie.html: hope to modularize mouseover style code and gain compliance. */
+/* last modified: 2002-9-20  by Marek Lugowski, after Rene Rivera. */
+
+TD.mouseover1 { background: url(a_images/u0104.gif) }
+TD.mouseover1:hover { background: url(a_images/u0105.gif) }
+
+TD.mouseover2 { background: url(a_images/u0106.gif) }
+TD.mouseover2:hover { background: url(a_images/u0107.gif) }
+
+TD.mouseover3 { background: url(a_images/u0118.gif) }
+TD.mouseover3:hover { background: url(a_images/u0119.gif) }
+
+TD.mouseover4 { background: url(a_images/u0141.gif) }
+TD.mouseover4:hover { background: url(a_images/u0142.gif) }
+
+TD.mouseover5 { background: url(a_images/u0143.gif) }
+TD.mouseover5:hover { background: url(a_images/u0144.gif) }
+
+TD.mouseover6 { background: url(a_images/u00d3.gif) }
+TD.mouseover6:hover { background: url(a_images/u00f3.gif) }
+
+TD.mouseover7 { background: url(a_images/u015a.gif) }
+TD.mouseover7:hover { background: url(a_images/u015b.gif) }
+
+TD.mouseover8 { background: url(a_images/u0179.gif) }
+TD.mouseover8:hover { background: url(a_images/u017a.gif) }
