@@ -1,0 +1,22 @@
+stats-6-3-2001.html:    Distinct hosts served: 1,107
+stats-6-10-2001.html:   Distinct hosts served: 1,132
+stats-6-17-2001.html:   Distinct hosts served: 1,119
+stats-6-24-2001.html:   Distinct hosts served: 1,038
+stats-7- 1-2001.html:   Distinct hosts served: 1,018
+stats-7- 8-2001.html:   Distinct hosts served:   944
+stats-7-15-2001.html:   Distinct hosts served: 1,017
+stats-7-22-2001.html:   Distinct hosts served: 1,112
+stats-7-29-2001.html:   Distinct hosts served: 1,062
+stats-8- 5-2001.html:   Distinct hosts served: 1,051
+stats-8-12-2001.html:   Distinct hosts served: 1,077
+stats-8-19-2001.html:   Distinct hosts served: 1,003
+stats-8-26-2001.html:   Distinct hosts served: 1,038
+stats-9- 2-2001.html:   Distinct hosts served:   918
+stats-9- 9-2001.html:   Distinct hosts served:   960
+stats-9-16-2001.html:   Distinct hosts served:   875
+stats-9-23-2001.html:   Distinct hosts served: 1,118
+stats-9-30-2001.html:   Distinct hosts served: 1,086
+stats-10- 7-2001.html:  Distinct hosts served: 1,321
+stats-10-14-2001.html:  Distinct hosts served: 1,153
+stats-10-21-2001.html:  Distinct hosts served: 1,161
+
