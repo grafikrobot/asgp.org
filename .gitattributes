@@ -380,6 +380,7 @@ images/ASGP2.png -text
 images/AgD10_Icon.jpg -text
 images/AgD11_Icon.jpg -text
 images/AgD12_Icon.jpg -text
+images/AgD13_Icon.gif svneol=native#unset
 images/AgD2-3_Icon.gif -text
 images/AgD4_Icon.gif -text
 images/AgD5_Icon.jpg -text
@@ -423,6 +424,8 @@ images/agd11Cover.jpg -text
 images/agd11Cover_sm.jpg -text
 images/agd12Cover.jpg -text
 images/agd12Cover_sm.jpg -text
+images/agd13Cover.jpg svneol=native#unset
+images/agd13Cover_sm.jpg svneol=native#unset
 images/agd5Cover.jpg -text
 images/agd5Cover_sm.jpg -text
 images/agd6Cover.jpg -text
