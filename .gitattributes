@@ -1,4 +1,5 @@
 * text=auto !eol
+/AgD13.pdf svneol=native#unset
 a_images/066.jpg -text
 a_images/067.jpg -text
 a_images/171.jpg -text
