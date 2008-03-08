@@ -7,6 +7,7 @@
 /5figure.html svneol=native#text/html
 /6.renay.html svneol=native#text/html
 /AgD13-final.pdf -text svneol=unset#application/pdf
+/AgD13-print.pdf -text svneol=unset#application/pdf
 /AgD13.pdf -text svneol=unset#application/pdf
 /AgDIndex.html svneol=native#text/html
 /Alexey.html svneol=native#text/html
