@@ -1,632 +1,1019 @@
 * text=auto !eol
-/AgD13.pdf svneol=native#unset
-a_images/066.jpg -text
-a_images/067.jpg -text
-a_images/171.jpg -text
-a_images/214-a.jpg -text
-a_images/AgD.png -text
-a_images/AgD4_Icon.gif -text
-a_images/AgD5_Icon.jpg -text
-a_images/AgD6_Icon.jpg -text
-a_images/AgD7_Icon.jpg -text
-a_images/Agd8_Icon.jpg -text
-a_images/BLACK18.jpg -text
-a_images/BlackHare_Icon.jpg -text
-a_images/C-center-face-katja.gif -text
-a_images/C-shoulder-katja.gif -text
-a_images/CanadianCentralPacificCoast.jpg -text
-a_images/CanadianPacific.jpg -text
-a_images/Cristaapplea.jpg -text
-a_images/Cristaappleb.jpg -text
-a_images/Cristaeveninga.jpg -text
-a_images/Cristaeveningb.jpg -text
-a_images/Cristamorninga.jpg -text
-a_images/Cristamorningb.jpg -text
-a_images/Cristapearl.gif -text
-a_images/Cristapearl.ico -text
-a_images/Cristastilifea.jpg -text
-a_images/Cristastilifeb.jpg -text
-a_images/Cristawastumpa.jpg -text
-a_images/Cristawastumpb.jpg -text
-a_images/E-open-katja.gif -text
-a_images/HB_Icon.gif -text
-a_images/LeftHand_Icon.jpg -text
-a_images/NE-face-katja.gif -text
-a_images/NW-face-katja.gif -text
-a_images/Q_Icon.gif -text
-a_images/REN_Icon.gif -text
-a_images/S-south-silk-katja.gif -text
-a_images/SE-statue-katja.gif -text
-a_images/SW-hair-hilite-katja.gif -text
-a_images/Strings_Icon.jpg -text
-a_images/Tallleft-less.jpg -text
-a_images/Tallleft.jpg -text
-a_images/Tallright-less.jpg -text
-a_images/Tallright.jpg -text
-a_images/W-western-slope-katja.gif -text
-a_images/aggie-s.GIF -text
-a_images/aggie-z.GIF -text
-a_images/all.jpg -text
-a_images/art42.jpg -text
-a_images/art50.jpg -text
-a_images/bafrica.jpeg -text
-a_images/bafrica.jpg -text
-a_images/bafrica2.jpeg -text
-a_images/blue1.gif -text
-a_images/blue1.ico -text
-a_images/blue3.gif -text
-a_images/blue3.ico -text
-a_images/boomerang1.gif -text
-a_images/boomerang2.gif -text
-a_images/boomerang3.gif -text
-a_images/boomerang4.gif -text
-a_images/born-sliver.jpg -text
-a_images/born.jpg -text
-a_images/bottle.gif -text
-a_images/bottle.jpeg -text
-a_images/bottle1.jpeg -text
-a_images/bottle2.jpeg -text
-a_images/bottle3.jpeg -text
-a_images/bottle4.jpeg -text
-a_images/bottle5.jpeg -text
-a_images/bottle6.jpeg -text
-a_images/bottle7.jpeg -text
-a_images/bottle8.jpeg -text
-a_images/bottle9.jpeg -text
-a_images/bparis.jpeg -text
-a_images/bparis.jpg -text
-a_images/bplanets.jpeg -text
-a_images/bplanets.jpg -text
-a_images/button.gif -text
-a_images/buttonbar.gif -text
-a_images/c-1.jpg -text
-a_images/c-2.jpg -text
-a_images/c-3.jpg -text
-a_images/c-4.jpg -text
-a_images/c-5.jpg -text
-a_images/c-6.jpg -text
-a_images/c-7.jpg -text
-a_images/candy-1.jpg -text
-a_images/candy-10.jpg -text
-a_images/candy-11.jpg -text
-a_images/candy-12.jpg -text
-a_images/candy-13.jpg -text
-a_images/candy-14.jpg -text
-a_images/candy-15.jpg -text
-a_images/candy-16.jpg -text
-a_images/candy-17.jpg -text
-a_images/candy-18.jpg -text
-a_images/candy-2.jpg -text
-a_images/candy-3.jpg -text
-a_images/candy-4.jpg -text
-a_images/candy-5.jpg -text
-a_images/candy-6.jpg -text
-a_images/candy-7.jpg -text
-a_images/candy-8.jpg -text
-a_images/candy-9.jpg -text
-a_images/cannot-tell-which-is-which.jpg -text
-a_images/caveback.jpeg -text
-a_images/coffee.gif -text
-a_images/coffee.ico -text
-a_images/coral2.gif -text
-a_images/coral2.ico -text
-a_images/crow.gif -text
-a_images/dbutton.gif -text
-a_images/dbutton.ico -text
-a_images/dschdr-sliver.jpg -text
-a_images/dschdr.jpg -text
-a_images/duck-sliver.jpg -text
-a_images/duck.jpg -text
-a_images/eagle.gif -text
-a_images/east-meets-west-sign.jpg -text
-a_images/f-berlin.GIF -text
-a_images/f-businesswoman.GIF -text
-a_images/f-crocodile.GIF -text
-a_images/f-da-bears.GIF -text
-a_images/f-emitter.GIF -text
-a_images/f-lizard-story.GIF -text
-a_images/f-moon-m.GIF -text
-a_images/f-myrtle-beach-s-dollar.GIF -text
-a_images/f-prince-edward-island.GIF -text
-a_images/f-puerto-rico.GIF -text
-a_images/f-rigerator.GIF -text
-a_images/f-t-rex.GIF -text
-a_images/face1.jpg -text
-a_images/face2.jpg -text
-a_images/face3.jpg -text
-a_images/face4.jpg -text
-a_images/face5.jpg -text
-a_images/face6.jpg -text
-a_images/face7.jpg -text
-a_images/face8.jpg -text
-a_images/face9.jpg -text
-a_images/favicon.ico -text
-a_images/fbutton.gif -text
-a_images/fbutton.ico -text
-a_images/freckled.gif -text
-a_images/freckled.ico -text
-a_images/grayE.gif -text
-a_images/grayN.gif -text
-a_images/grayNE.gif -text
-a_images/grayNW.gif -text
-a_images/grayS.gif -text
-a_images/graySE.gif -text
-a_images/graySW.gif -text
-a_images/grayW.gif -text
-a_images/green-face.gif -text
-a_images/green-is-for-starboard.jpg -text
-a_images/green-jade.gif -text
-a_images/green-jade.ico -text
-a_images/green1.gif -text
-a_images/green1.ico -text
-a_images/green_pearl.gif -text
-a_images/gunslinger.gif -text
-a_images/hbutton.gif -text
-a_images/hbutton.ico -text
-a_images/her-starboard-hand-up.jpg -text
-a_images/hopiSilver.jpg -text
-a_images/horse1.gif -text
-a_images/horse2.gif -text
-a_images/horse3.gif -text
-a_images/horse4.gif -text
-a_images/horse5.gif -text
-a_images/horse6.gif -text
-a_images/horse7.gif -text
-a_images/isnn-agd-masthead.gif -text
-a_images/itile1.gif -text
-a_images/itile10.gif -text
-a_images/itile11.gif -text
-a_images/itile12.gif -text
-a_images/itile2.gif -text
-a_images/itile3.gif -text
-a_images/itile4.gif -text
-a_images/itile5.gif -text
-a_images/itile6.gif -text
-a_images/itile7.gif -text
-a_images/itile8.gif -text
-a_images/itile9.gif -text
-a_images/itotal.jpg -text
-a_images/jarPebble.gif -text
-a_images/jarPebble2.gif -text
-a_images/jarPebble2.ico -text
-a_images/just-a-pretty-color.jpg -text
-a_images/katja-eight.jpg -text
-a_images/katja-five.jpg -text
-a_images/katja-four.jpg -text
-a_images/katja-mouse-pad-smaller.jpg -text
-a_images/katja-nine.jpg -text
-a_images/katja-one.jpg -text
-a_images/katja-seven.jpg -text
-a_images/katja-six.jpg -text
-a_images/katja-three.jpg -text
-a_images/katja-two.jpg -text
-a_images/kokopellis-prayer-feathers.gif -text
-a_images/krawczyk1.jpg -text
-a_images/krawczyk6.jpg -text
-a_images/krawczyk7.jpg -text
-a_images/krawczyk8.jpg -text
-a_images/leaf1.gif -text
-a_images/leaf2.gif -text
-a_images/leaf4.gif -text
-a_images/leaf5.gif -text
-a_images/leaf6.gif -text
-a_images/leaf7.gif -text
-a_images/lilacs.gif -text
-a_images/mado-sliver.jpg -text
-a_images/mado.jpg -text
-a_images/man-in-a-maze.gif -text
-a_images/man-on-a-platter.gif -text
-a_images/man-on-a-platter.jpg -text
-a_images/map.jpg -text
-a_images/map1.jpg -text
-a_images/map2.jpg -text
-a_images/map3.jpg -text
-a_images/map4.jpg -text
-a_images/map5.jpg -text
-a_images/map6.jpg -text
-a_images/map7.jpg -text
-a_images/mapbutton.jpg -text
-a_images/messy-sliver.jpg -text
-a_images/messy.jpg -text
-a_images/monster-tail.gif -text
-a_images/monster.gif -text
-a_images/moon.gif -text
-a_images/mozo-stencil.gif -text
-a_images/mozo.gif -text
-a_images/ms-1.jpg -text
-a_images/ms-10.jpg -text
-a_images/ms-11.jpg -text
-a_images/ms-12.jpg -text
-a_images/ms-13.jpg -text
-a_images/ms-14.jpg -text
-a_images/ms-2.jpg -text
-a_images/ms-3.jpg -text
-a_images/ms-4.jpg -text
-a_images/ms-5.jpg -text
-a_images/ms-6.jpg -text
-a_images/ms-7.jpg -text
-a_images/ms-8.jpg -text
-a_images/ms-9.jpg -text
-a_images/ms-hair.jpg -text
-a_images/ms-taboo.jpg -text
-a_images/my-heaviest-pockmarked-tips.gif -text
-a_images/naval.jpg -text
-a_images/naval1.jpg -text
-a_images/naval10.jpg -text
-a_images/naval11.jpg -text
-a_images/naval2.jpg -text
-a_images/naval3.jpg -text
-a_images/naval4.jpg -text
-a_images/naval5.jpg -text
-a_images/naval6.jpg -text
-a_images/naval7.jpg -text
-a_images/naval8.jpg -text
-a_images/naval9.jpg -text
-a_images/new-room.gif -text
-a_images/p-1.jpg -text
-a_images/p-2.jpg -text
-a_images/p-3.jpg -text
-a_images/p-4.jpg -text
-a_images/p-5.jpg -text
-a_images/p-6.jpg -text
-a_images/p-7.jpg -text
-a_images/p-8.jpg -text
-a_images/p-9.jpg -text
-a_images/pansy.gif -text
-a_images/phil-bola.gif -text
-a_images/piece1.gif -text
-a_images/piece2.gif -text
-a_images/piece3.gif -text
-a_images/piece4.gif -text
-a_images/piece5.gif -text
-a_images/piece6.gif -text
-a_images/poppy.gif -text
-a_images/pretty1.gif -text
-a_images/pretty1.ico -text
-a_images/prettyprettypretty.jpg -text
-a_images/r.gif -text
-a_images/really-sharp-tips-in-loop.gif -text
-a_images/red-dragon.gif -text
-a_images/red-is-for-port.jpg -text
-a_images/red-new-room.gif -text
-a_images/red1.gif -text
-a_images/red1.ico -text
-a_images/redred.gif -text
-a_images/redred.ico -text
-a_images/rhododen.gif -text
-a_images/roundish-tips.gif -text
-a_images/sharp-tips.gif -text
-a_images/silo-sliver.jpg -text
-a_images/silo.jpg -text
-a_images/silver1.gif -text
-a_images/silver1.ico -text
-a_images/south.gif -text
-a_images/space-button-bottom-L.GIF -text
-a_images/space-button-bottom-R.GIF -text
-a_images/space-button-top-R.GIF -text
-a_images/space-over-red.JPG -text
-a_images/space.gif -text
-a_images/surferback.gif -text
-a_images/surferboard.gif -text
-a_images/surferbody.gif -text
-a_images/surferchunk.gif -text
-a_images/surferclaw.gif -text
-a_images/surferdoghead.gif -text
-a_images/surfergrasshopper.gif -text
-a_images/surferpearl-old.gif -text
-a_images/surferpearl.gif -text
-a_images/surferpearl.ico -text
-a_images/surfertail.gif -text
-a_images/surfertip.gif -text
-a_images/surfervortex.gif -text
-a_images/tech-sliver.jpg -text
-a_images/tech.jpg -text
-a_images/teeth-candy.jpg -text
-a_images/texas.GIF -text
-a_images/u00d3.gif -text
-a_images/u00d3.jpg -text
-a_images/u00f3.gif -text
-a_images/u00f3.jpg -text
-a_images/u0104.gif -text
-a_images/u0104.jpg -text
-a_images/u0105.gif -text
-a_images/u0105.jpg -text
-a_images/u0106.gif -text
-a_images/u0106.jpg -text
-a_images/u0107.gif -text
-a_images/u0107.jpg -text
-a_images/u0118.gif -text
-a_images/u0118.jpg -text
-a_images/u0119.gif -text
-a_images/u0119.jpg -text
-a_images/u0141.gif -text
-a_images/u0141.jpg -text
-a_images/u0142.gif -text
-a_images/u0142.jpg -text
-a_images/u0143.gif -text
-a_images/u0143.jpg -text
-a_images/u0144.gif -text
-a_images/u0144.jpg -text
-a_images/u015a.gif -text
-a_images/u015a.jpg -text
-a_images/u015b.gif -text
-a_images/u015b.jpg -text
-a_images/u0179.gif -text
-a_images/u0179.jpg -text
-a_images/u017a.gif -text
-a_images/u017a.jpg -text
-a_images/under-sliver.jpg -text
-a_images/under.jpg -text
-a_images/violet.gif -text
-a_images/welcome.gif -text
-a_images/welcome14oct.gif -text
-a_images/welcome22.gif -text
-a_images/welcome22bis.gif -text
-a_images/welcome3.gif -text
-a_images/white1.gif -text
-a_images/white1.ico -text
-a_images/wild1.gif -text
-a_images/wild2.gif -text
-a_images/wild3.gif -text
-a_images/wild4.gif -text
-a_images/wild5.gif -text
-a_images/wild6.gif -text
-a_images/yellow1.gif -text
-a_images/yo.gif -text
-broadsides/broadside-w.pdf -text
-broadsides/chaffin3.pdf -text
-broadsides/deb.pdf -text
-broadsides/jay-ferrari-coffee.pdf -text
-broadsides/jay-ferrari-laundry.pdf -text
-broadsides/jen-jensen.pdf -text
-broadsides/jenni.pdf -text
-broadsides/karen.pdf -text
-broadsides/katja.pdf -text
-broadsides/kim.pdf -text
-broadsides/leeann.pdf -text
-broadsides/limpets.pdf -text
-broadsides/marek.pdf -text
-broadsides/mere.pdf -text
-broadsides/nelson.pdf -text
-broadsides/paul.pdf -text
-broadsides/ray.pdf -text
-broadsides/renay.pdf -text
-/favicon.ico svneol=native#unset
-images/3carrots.gif -text
-images/5yearold.gif -text
-images/ALEX_Icon.gif -text
-images/ASGP2.ico -text
-images/ASGP2.png -text
-images/AgD10_Icon.jpg -text
-images/AgD11_Icon.jpg -text
-images/AgD12_Icon.jpg -text
-images/AgD13_Icon.gif svneol=native#unset
-images/AgD2-3_Icon.gif -text
-images/AgD4_Icon.gif -text
-images/AgD5_Icon.jpg -text
-images/AgD6_Icon.jpg -text
-images/AgD7_Icon.jpg -text
-images/AgD9_Icon.jpg -text
-images/AgDIcon.jpg -text
-images/AgDIndex.gif -text
-images/Agd8_Icon.jpg -text
-images/BlackHare.gif -text
-images/BlackHare_Icon.jpg -text
-images/BlackHare_sm.gif -text
-images/HB_Icon.gif -text
-images/Issue1AgD.jpg -text
-images/LCM_Icon.gif -text
-images/LeftHand.jpg -text
-images/LeftHand_Icon.jpg -text
-images/LeftHand_sm.jpg -text
-images/MyMask.jpg -text
-images/MyMask_Icon.jpg -text
-images/MyMask_sm.jpg -text
-images/NM_Icon.gif -text
-images/OCD_Icon.gif -text
-images/PP_Icon.gif -text
-images/Q_Icon.gif -text
-images/REN_Icon.gif -text
-images/SJ_Icon.gif -text
-images/Strings.jpg -text
-images/Strings_Icon.jpg -text
-images/Strings_sm.jpg -text
-images/TL_Icon.gif -text
-images/TS_Icon.gif -text
-images/UP_Icon.gif -text
-images/ag2-3Cover.jpg -text
-images/ag2-3Cover_sm.jpg -text
-images/ag4Cover.jpg -text
-images/ag4Cover_sm.jpg -text
-images/agd10Cover.jpg -text
-images/agd10Cover_sm.jpg -text
-images/agd11Cover.jpg -text
-images/agd11Cover_sm.jpg -text
-images/agd12Cover.jpg -text
-images/agd12Cover_sm.jpg -text
-images/agd13Cover.jpg svneol=native#unset
-images/agd13Cover_sm.jpg svneol=native#unset
-images/agd5Cover.jpg -text
-images/agd5Cover_sm.jpg -text
-images/agd6Cover.jpg -text
-images/agd6Cover_sm.jpg -text
-images/agd7Cover.jpg -text
-images/agd7Cover_sm.jpg -text
-images/agd8Cover.jpg -text
-images/agd8Cover_sm.jpg -text
-images/agd9Cover.jpg -text
-images/agd9Cover_sm.jpg -text
-images/alexeyCover.gif -text
-images/alexeyCover_sm.gif -text
-images/alexeyOnion2.jpg -text
-images/amazon-in-assoc2.gif -text
-images/amazon-logo_micro_bw.gif -text
-images/amazon-smlogo.gif -text
-images/birthdayCake.gif -text
-images/bluenote.gif -text
-images/book2.gif -text
-images/color-karen.gif -text
-images/compass.gif -text
-images/coverart.jpeg -text
-images/coverart_sm.jpeg -text
-images/crayons.gif -text
-images/cupid.gif -text
-images/dougCover.gif -text
-images/dougCover_sm.gif -text
-images/fat-plane.gif -text
-images/favicon.ico -text
-images/flowerPots.gif -text
-images/hands.jpeg -text
-images/home.gif -text
-images/house-red-wall.gif -text
-images/house.gif -text
-images/illinois-2007-ASGP-CoR-500.jpg -text
-images/illinois-retail-certificate.gif -text
-images/jalanCover.gif -text
-images/jalanCover_sm.gif -text
-images/jeffreyCover.gif -text
-images/jeffreyCover_sm.gif -text
-images/jesseCover.gif -text
-images/jesseCover_sm.gif -text
-images/karenCover.jpg -text
-images/karenCover_sm.jpg -text
-images/ladybug.gif -text
-images/large_asgp.jpeg -text
-images/leeann2Cover.gif -text
-images/leeann2Cover_sm.gif -text
-images/leeannCover.gif -text
-images/leeannCover_sm.gif -text
-images/light.jpeg -text
-images/lobby.gif -text
-images/naked.gif -text
-images/naked_sm.gif -text
-images/next.gif -text
-images/north.gif -text
-images/page-button.gif -text
-images/page-button2.gif -text
-images/paulCover.gif -text
-images/paulCover_sm.gif -text
-images/pointing.gif -text
-images/previous.gif -text
-images/purple-marker.gif -text
-images/red-school.gif -text
-images/redcliffs.jpeg -text
-images/renay-kitchen-kolor.gif -text
-images/renayCover.gif -text
-images/renayCover_sm.gif -text
-images/return-l.gif -text
-images/rib_trn.gif -text
-images/small_asgp.gif -text
-images/south.gif -text
-images/southEast-helmet.gif -text
-images/southEast.gif -text
-images/southWest.gif -text
-images/tile.gif -text
-images/tile19jun00.jpg -text
-images/utah-canyonlands1995.jpg -text
-images/west.gif -text
+/1.renay.html svneol=native#text/html
+/2.renay.html svneol=native#text/html
+/3.renay.html svneol=native#text/html
+/4.renay.html svneol=native#text/html
+/5.renay.html svneol=native#text/html
+/5figure.html svneol=native#text/html
+/6.renay.html svneol=native#text/html
+/AgD13-final.pdf -text svneol=unset#application/pdf
+/AgD13.pdf -text svneol=unset#application/pdf
+/AgDIndex.html svneol=native#text/html
+/Alexey.html svneol=native#text/html
+/BlackHare.html svneol=native#text/html
+/Canadian.html svneol=native#text/html
+/Doug.html svneol=native#text/html
+/HaloBrace.html svneol=native#text/html
+/Issue10AgD.html svneol=native#text/html
+/Issue11AgD.html svneol=native#text/html
+/Issue12AgD.html svneol=native#text/html
+/Issue13AgD.html svneol=native#text/html
+/Issue1AgD.html svneol=native#text/html
+/Issue2-3AgD.html svneol=native#text/html
+/Issue4AgD.html svneol=native#text/html
+/Issue5AgD.html svneol=native#text/html
+/Issue6AgD.html svneol=native#text/html
+/Issue7AgD.html svneol=native#text/html
+/Issue8AgD.html svneol=native#text/html
+/Issue9AgD.html svneol=native#text/html
+/Jalan.html svneol=native#text/html
+/LeftHand.html svneol=native#text/html
+/MyMask.html svneol=native#text/html
+/Objects.html svneol=native#text/html
+/Postcards.html svneol=native#text/html
+/Quatrain.html svneol=native#text/html
+/Strings.html svneol=native#text/html
+/Tenement.html svneol=native#text/html
+/They.html svneol=native#text/html
+/Torch.html svneol=native#text/html
+/UtahPoems.html svneol=native#text/html
+a_images/066.jpg -text svneol=unset#image/jpeg
+a_images/067.jpg -text svneol=unset#image/jpeg
+a_images/171.jpg -text svneol=unset#image/jpeg
+a_images/214-a.jpg -text svneol=unset#image/jpeg
+a_images/AgD.png -text svneol=unset#image/png
+a_images/AgD4_Icon.gif -text svneol=unset#image/gif
+a_images/AgD5_Icon.jpg -text svneol=unset#image/jpeg
+a_images/AgD6_Icon.jpg -text svneol=unset#image/jpeg
+a_images/AgD7_Icon.jpg -text svneol=unset#image/jpeg
+a_images/Agd8_Icon.jpg -text svneol=unset#image/jpeg
+a_images/BLACK18.jpg -text svneol=unset#image/jpeg
+a_images/BlackHare_Icon.jpg -text svneol=unset#image/jpeg
+a_images/C-center-face-katja.gif -text svneol=unset#image/gif
+a_images/C-shoulder-katja.gif -text svneol=unset#image/gif
+a_images/CanadianCentralPacificCoast.jpg -text svneol=unset#image/jpeg
+a_images/CanadianPacific.jpg -text svneol=unset#image/jpeg
+a_images/Cristaapplea.jpg -text svneol=unset#image/jpeg
+a_images/Cristaappleb.jpg -text svneol=unset#image/jpeg
+a_images/Cristaeveninga.jpg -text svneol=unset#image/jpeg
+a_images/Cristaeveningb.jpg -text svneol=unset#image/jpeg
+a_images/Cristamorninga.jpg -text svneol=unset#image/jpeg
+a_images/Cristamorningb.jpg -text svneol=unset#image/jpeg
+a_images/Cristapearl.gif -text svneol=unset#image/gif
+a_images/Cristapearl.ico -text svneol=unset#image/ico
+a_images/Cristastilifea.jpg -text svneol=unset#image/jpeg
+a_images/Cristastilifeb.jpg -text svneol=unset#image/jpeg
+a_images/Cristawastumpa.jpg -text svneol=unset#image/jpeg
+a_images/Cristawastumpb.jpg -text svneol=unset#image/jpeg
+a_images/E-open-katja.gif -text svneol=unset#image/gif
+a_images/HB_Icon.gif -text svneol=unset#image/gif
+a_images/LeftHand_Icon.jpg -text svneol=unset#image/jpeg
+a_images/NE-face-katja.gif -text svneol=unset#image/gif
+a_images/NW-face-katja.gif -text svneol=unset#image/gif
+a_images/Q_Icon.gif -text svneol=unset#image/gif
+a_images/REN_Icon.gif -text svneol=unset#image/gif
+a_images/S-south-silk-katja.gif -text svneol=unset#image/gif
+a_images/SE-statue-katja.gif -text svneol=unset#image/gif
+a_images/SW-hair-hilite-katja.gif -text svneol=unset#image/gif
+a_images/Strings_Icon.jpg -text svneol=unset#image/jpeg
+a_images/Tallleft-less.jpg -text svneol=unset#image/jpeg
+a_images/Tallleft.jpg -text svneol=unset#image/jpeg
+a_images/Tallright-less.jpg -text svneol=unset#image/jpeg
+a_images/Tallright.jpg -text svneol=unset#image/jpeg
+a_images/W-western-slope-katja.gif -text svneol=unset#image/gif
+a_images/aggie-s.GIF -text svneol=unset#image/gif
+a_images/aggie-z.GIF -text svneol=unset#image/gif
+a_images/all.jpg -text svneol=unset#image/jpeg
+a_images/art42.jpg -text svneol=unset#image/jpeg
+a_images/art50.jpg -text svneol=unset#image/jpeg
+a_images/bafrica.jpeg -text svneol=unset#image/jpeg
+a_images/bafrica.jpg -text svneol=unset#image/jpeg
+a_images/bafrica2.jpeg -text svneol=unset#image/jpeg
+a_images/blue1.gif -text svneol=unset#image/gif
+a_images/blue1.ico -text svneol=unset#image/ico
+a_images/blue3.gif -text svneol=unset#image/gif
+a_images/blue3.ico -text svneol=unset#image/ico
+a_images/boomerang1.gif -text svneol=unset#image/gif
+a_images/boomerang2.gif -text svneol=unset#image/gif
+a_images/boomerang3.gif -text svneol=unset#image/gif
+a_images/boomerang4.gif -text svneol=unset#image/gif
+a_images/born-sliver.jpg -text svneol=unset#image/jpeg
+a_images/born.jpg -text svneol=unset#image/jpeg
+a_images/bottle.gif -text svneol=unset#image/gif
+a_images/bottle.jpeg -text svneol=unset#image/jpeg
+a_images/bottle1.jpeg -text svneol=unset#image/jpeg
+a_images/bottle2.jpeg -text svneol=unset#image/jpeg
+a_images/bottle3.jpeg -text svneol=unset#image/jpeg
+a_images/bottle4.jpeg -text svneol=unset#image/jpeg
+a_images/bottle5.jpeg -text svneol=unset#image/jpeg
+a_images/bottle6.jpeg -text svneol=unset#image/jpeg
+a_images/bottle7.jpeg -text svneol=unset#image/jpeg
+a_images/bottle8.jpeg -text svneol=unset#image/jpeg
+a_images/bottle9.jpeg -text svneol=unset#image/jpeg
+a_images/bparis.jpeg -text svneol=unset#image/jpeg
+a_images/bparis.jpg -text svneol=unset#image/jpeg
+a_images/bplanets.jpeg -text svneol=unset#image/jpeg
+a_images/bplanets.jpg -text svneol=unset#image/jpeg
+a_images/button.gif -text svneol=unset#image/gif
+a_images/buttonbar.gif -text svneol=unset#image/gif
+a_images/c-1.jpg -text svneol=unset#image/jpeg
+a_images/c-2.jpg -text svneol=unset#image/jpeg
+a_images/c-3.jpg -text svneol=unset#image/jpeg
+a_images/c-4.jpg -text svneol=unset#image/jpeg
+a_images/c-5.jpg -text svneol=unset#image/jpeg
+a_images/c-6.jpg -text svneol=unset#image/jpeg
+a_images/c-7.jpg -text svneol=unset#image/jpeg
+a_images/candy-1.jpg -text svneol=unset#image/jpeg
+a_images/candy-10.jpg -text svneol=unset#image/jpeg
+a_images/candy-11.jpg -text svneol=unset#image/jpeg
+a_images/candy-12.jpg -text svneol=unset#image/jpeg
+a_images/candy-13.jpg -text svneol=unset#image/jpeg
+a_images/candy-14.jpg -text svneol=unset#image/jpeg
+a_images/candy-15.jpg -text svneol=unset#image/jpeg
+a_images/candy-16.jpg -text svneol=unset#image/jpeg
+a_images/candy-17.jpg -text svneol=unset#image/jpeg
+a_images/candy-18.jpg -text svneol=unset#image/jpeg
+a_images/candy-2.jpg -text svneol=unset#image/jpeg
+a_images/candy-3.jpg -text svneol=unset#image/jpeg
+a_images/candy-4.jpg -text svneol=unset#image/jpeg
+a_images/candy-5.jpg -text svneol=unset#image/jpeg
+a_images/candy-6.jpg -text svneol=unset#image/jpeg
+a_images/candy-7.jpg -text svneol=unset#image/jpeg
+a_images/candy-8.jpg -text svneol=unset#image/jpeg
+a_images/candy-9.jpg -text svneol=unset#image/jpeg
+a_images/cannot-tell-which-is-which.jpg -text svneol=unset#image/jpeg
+a_images/caveback.jpeg -text svneol=unset#image/jpeg
+a_images/coffee.gif -text svneol=unset#image/gif
+a_images/coffee.ico -text svneol=unset#image/ico
+a_images/coral2.gif -text svneol=unset#image/gif
+a_images/coral2.ico -text svneol=unset#image/ico
+a_images/crow.gif -text svneol=unset#image/gif
+a_images/dbutton.gif -text svneol=unset#image/gif
+a_images/dbutton.ico -text svneol=unset#image/ico
+a_images/dschdr-sliver.jpg -text svneol=unset#image/jpeg
+a_images/dschdr.jpg -text svneol=unset#image/jpeg
+a_images/duck-sliver.jpg -text svneol=unset#image/jpeg
+a_images/duck.jpg -text svneol=unset#image/jpeg
+a_images/eagle.gif -text svneol=unset#image/gif
+a_images/east-meets-west-sign.jpg -text svneol=unset#image/jpeg
+a_images/f-berlin.GIF -text svneol=unset#image/gif
+a_images/f-businesswoman.GIF -text svneol=unset#image/gif
+a_images/f-crocodile.GIF -text svneol=unset#image/gif
+a_images/f-da-bears.GIF -text svneol=unset#image/gif
+a_images/f-emitter.GIF -text svneol=unset#image/gif
+a_images/f-lizard-story.GIF -text svneol=unset#image/gif
+a_images/f-moon-m.GIF -text svneol=unset#image/gif
+a_images/f-myrtle-beach-s-dollar.GIF -text svneol=unset#image/gif
+a_images/f-prince-edward-island.GIF -text svneol=unset#image/gif
+a_images/f-puerto-rico.GIF -text svneol=unset#image/gif
+a_images/f-rigerator.GIF -text svneol=unset#image/gif
+a_images/f-t-rex.GIF -text svneol=unset#image/gif
+a_images/face1.jpg -text svneol=unset#image/jpeg
+a_images/face2.jpg -text svneol=unset#image/jpeg
+a_images/face3.jpg -text svneol=unset#image/jpeg
+a_images/face4.jpg -text svneol=unset#image/jpeg
+a_images/face5.jpg -text svneol=unset#image/jpeg
+a_images/face6.jpg -text svneol=unset#image/jpeg
+a_images/face7.jpg -text svneol=unset#image/jpeg
+a_images/face8.jpg -text svneol=unset#image/jpeg
+a_images/face9.jpg -text svneol=unset#image/jpeg
+a_images/favicon.ico -text svneol=unset#image/ico
+a_images/fbutton.gif -text svneol=unset#image/gif
+a_images/fbutton.ico -text svneol=unset#image/ico
+a_images/freckled.gif -text svneol=unset#image/gif
+a_images/freckled.ico -text svneol=unset#image/ico
+a_images/grayE.gif -text svneol=unset#image/gif
+a_images/grayN.gif -text svneol=unset#image/gif
+a_images/grayNE.gif -text svneol=unset#image/gif
+a_images/grayNW.gif -text svneol=unset#image/gif
+a_images/grayS.gif -text svneol=unset#image/gif
+a_images/graySE.gif -text svneol=unset#image/gif
+a_images/graySW.gif -text svneol=unset#image/gif
+a_images/grayW.gif -text svneol=unset#image/gif
+a_images/green-face.gif -text svneol=unset#image/gif
+a_images/green-is-for-starboard.jpg -text svneol=unset#image/jpeg
+a_images/green-jade.gif -text svneol=unset#image/gif
+a_images/green-jade.ico -text svneol=unset#image/ico
+a_images/green1.gif -text svneol=unset#image/gif
+a_images/green1.ico -text svneol=unset#image/ico
+a_images/green_pearl.gif -text svneol=unset#image/gif
+a_images/gunslinger.gif -text svneol=unset#image/gif
+a_images/hbutton.gif -text svneol=unset#image/gif
+a_images/hbutton.ico -text svneol=unset#image/ico
+a_images/her-starboard-hand-up.jpg -text svneol=unset#image/jpeg
+a_images/hopiSilver.jpg -text svneol=unset#image/jpeg
+a_images/horse1.gif -text svneol=unset#image/gif
+a_images/horse2.gif -text svneol=unset#image/gif
+a_images/horse3.gif -text svneol=unset#image/gif
+a_images/horse4.gif -text svneol=unset#image/gif
+a_images/horse5.gif -text svneol=unset#image/gif
+a_images/horse6.gif -text svneol=unset#image/gif
+a_images/horse7.gif -text svneol=unset#image/gif
+a_images/isnn-agd-masthead.gif -text svneol=unset#image/gif
+a_images/itile1.gif -text svneol=unset#image/gif
+a_images/itile10.gif -text svneol=unset#image/gif
+a_images/itile11.gif -text svneol=unset#image/gif
+a_images/itile12.gif -text svneol=unset#image/gif
+a_images/itile2.gif -text svneol=unset#image/gif
+a_images/itile3.gif -text svneol=unset#image/gif
+a_images/itile4.gif -text svneol=unset#image/gif
+a_images/itile5.gif -text svneol=unset#image/gif
+a_images/itile6.gif -text svneol=unset#image/gif
+a_images/itile7.gif -text svneol=unset#image/gif
+a_images/itile8.gif -text svneol=unset#image/gif
+a_images/itile9.gif -text svneol=unset#image/gif
+a_images/itotal.jpg -text svneol=unset#image/jpeg
+a_images/jarPebble.gif -text svneol=unset#image/gif
+a_images/jarPebble2.gif -text svneol=unset#image/gif
+a_images/jarPebble2.ico -text svneol=unset#image/ico
+a_images/just-a-pretty-color.jpg -text svneol=unset#image/jpeg
+a_images/katja-eight.jpg -text svneol=unset#image/jpeg
+a_images/katja-five.jpg -text svneol=unset#image/jpeg
+a_images/katja-four.jpg -text svneol=unset#image/jpeg
+a_images/katja-mouse-pad-smaller.jpg -text svneol=unset#image/jpeg
+a_images/katja-nine.jpg -text svneol=unset#image/jpeg
+a_images/katja-one.jpg -text svneol=unset#image/jpeg
+a_images/katja-seven.jpg -text svneol=unset#image/jpeg
+a_images/katja-six.jpg -text svneol=unset#image/jpeg
+a_images/katja-three.jpg -text svneol=unset#image/jpeg
+a_images/katja-two.jpg -text svneol=unset#image/jpeg
+a_images/kokopellis-prayer-feathers.gif -text svneol=unset#image/gif
+a_images/krawczyk1.jpg -text svneol=unset#image/jpeg
+a_images/krawczyk6.jpg -text svneol=unset#image/jpeg
+a_images/krawczyk7.jpg -text svneol=unset#image/jpeg
+a_images/krawczyk8.jpg -text svneol=unset#image/jpeg
+a_images/leaf1.gif -text svneol=unset#image/gif
+a_images/leaf2.gif -text svneol=unset#image/gif
+a_images/leaf4.gif -text svneol=unset#image/gif
+a_images/leaf5.gif -text svneol=unset#image/gif
+a_images/leaf6.gif -text svneol=unset#image/gif
+a_images/leaf7.gif -text svneol=unset#image/gif
+a_images/lilacs.gif -text svneol=unset#image/gif
+a_images/mado-sliver.jpg -text svneol=unset#image/jpeg
+a_images/mado.jpg -text svneol=unset#image/jpeg
+a_images/man-in-a-maze.gif -text svneol=unset#image/gif
+a_images/man-on-a-platter.gif -text svneol=unset#image/gif
+a_images/man-on-a-platter.jpg -text svneol=unset#image/jpeg
+a_images/map.jpg -text svneol=unset#image/jpeg
+a_images/map1.jpg -text svneol=unset#image/jpeg
+a_images/map2.jpg -text svneol=unset#image/jpeg
+a_images/map3.jpg -text svneol=unset#image/jpeg
+a_images/map4.jpg -text svneol=unset#image/jpeg
+a_images/map5.jpg -text svneol=unset#image/jpeg
+a_images/map6.jpg -text svneol=unset#image/jpeg
+a_images/map7.jpg -text svneol=unset#image/jpeg
+a_images/mapbutton.jpg -text svneol=unset#image/jpeg
+a_images/messy-sliver.jpg -text svneol=unset#image/jpeg
+a_images/messy.jpg -text svneol=unset#image/jpeg
+a_images/monster-tail.gif -text svneol=unset#image/gif
+a_images/monster.gif -text svneol=unset#image/gif
+a_images/moon.gif -text svneol=unset#image/gif
+a_images/mozo-stencil.gif -text svneol=unset#image/gif
+a_images/mozo.gif -text svneol=unset#image/gif
+a_images/ms-1.jpg -text svneol=unset#image/jpeg
+a_images/ms-10.jpg -text svneol=unset#image/jpeg
+a_images/ms-11.jpg -text svneol=unset#image/jpeg
+a_images/ms-12.jpg -text svneol=unset#image/jpeg
+a_images/ms-13.jpg -text svneol=unset#image/jpeg
+a_images/ms-14.jpg -text svneol=unset#image/jpeg
+a_images/ms-2.jpg -text svneol=unset#image/jpeg
+a_images/ms-3.jpg -text svneol=unset#image/jpeg
+a_images/ms-4.jpg -text svneol=unset#image/jpeg
+a_images/ms-5.jpg -text svneol=unset#image/jpeg
+a_images/ms-6.jpg -text svneol=unset#image/jpeg
+a_images/ms-7.jpg -text svneol=unset#image/jpeg
+a_images/ms-8.jpg -text svneol=unset#image/jpeg
+a_images/ms-9.jpg -text svneol=unset#image/jpeg
+a_images/ms-hair.jpg -text svneol=unset#image/jpeg
+a_images/ms-taboo.jpg -text svneol=unset#image/jpeg
+a_images/my-heaviest-pockmarked-tips.gif -text svneol=unset#image/gif
+a_images/naval.jpg -text svneol=unset#image/jpeg
+a_images/naval1.jpg -text svneol=unset#image/jpeg
+a_images/naval10.jpg -text svneol=unset#image/jpeg
+a_images/naval11.jpg -text svneol=unset#image/jpeg
+a_images/naval2.jpg -text svneol=unset#image/jpeg
+a_images/naval3.jpg -text svneol=unset#image/jpeg
+a_images/naval4.jpg -text svneol=unset#image/jpeg
+a_images/naval5.jpg -text svneol=unset#image/jpeg
+a_images/naval6.jpg -text svneol=unset#image/jpeg
+a_images/naval7.jpg -text svneol=unset#image/jpeg
+a_images/naval8.jpg -text svneol=unset#image/jpeg
+a_images/naval9.jpg -text svneol=unset#image/jpeg
+a_images/new-room.gif -text svneol=unset#image/gif
+a_images/p-1.jpg -text svneol=unset#image/jpeg
+a_images/p-2.jpg -text svneol=unset#image/jpeg
+a_images/p-3.jpg -text svneol=unset#image/jpeg
+a_images/p-4.jpg -text svneol=unset#image/jpeg
+a_images/p-5.jpg -text svneol=unset#image/jpeg
+a_images/p-6.jpg -text svneol=unset#image/jpeg
+a_images/p-7.jpg -text svneol=unset#image/jpeg
+a_images/p-8.jpg -text svneol=unset#image/jpeg
+a_images/p-9.jpg -text svneol=unset#image/jpeg
+a_images/pansy.gif -text svneol=unset#image/gif
+a_images/phil-bola.gif -text svneol=unset#image/gif
+a_images/piece1.gif -text svneol=unset#image/gif
+a_images/piece2.gif -text svneol=unset#image/gif
+a_images/piece3.gif -text svneol=unset#image/gif
+a_images/piece4.gif -text svneol=unset#image/gif
+a_images/piece5.gif -text svneol=unset#image/gif
+a_images/piece6.gif -text svneol=unset#image/gif
+a_images/poppy.gif -text svneol=unset#image/gif
+a_images/pretty1.gif -text svneol=unset#image/gif
+a_images/pretty1.ico -text svneol=unset#image/ico
+a_images/prettyprettypretty.jpg -text svneol=unset#image/jpeg
+a_images/r.gif -text svneol=unset#image/gif
+a_images/really-sharp-tips-in-loop.gif -text svneol=unset#image/gif
+a_images/red-dragon.gif -text svneol=unset#image/gif
+a_images/red-is-for-port.jpg -text svneol=unset#image/jpeg
+a_images/red-new-room.gif -text svneol=unset#image/gif
+a_images/red1.gif -text svneol=unset#image/gif
+a_images/red1.ico -text svneol=unset#image/ico
+a_images/redred.gif -text svneol=unset#image/gif
+a_images/redred.ico -text svneol=unset#image/ico
+a_images/rhododen.gif -text svneol=unset#image/gif
+a_images/roundish-tips.gif -text svneol=unset#image/gif
+a_images/sharp-tips.gif -text svneol=unset#image/gif
+a_images/silo-sliver.jpg -text svneol=unset#image/jpeg
+a_images/silo.jpg -text svneol=unset#image/jpeg
+a_images/silver1.gif -text svneol=unset#image/gif
+a_images/silver1.ico -text svneol=unset#image/ico
+a_images/south.gif -text svneol=unset#image/gif
+a_images/space-button-bottom-L.GIF -text svneol=unset#image/gif
+a_images/space-button-bottom-R.GIF -text svneol=unset#image/gif
+a_images/space-button-top-R.GIF -text svneol=unset#image/gif
+a_images/space-over-red.JPG -text svneol=unset#image/jpeg
+a_images/space.gif -text svneol=unset#image/gif
+a_images/surferback.gif -text svneol=unset#image/gif
+a_images/surferboard.gif -text svneol=unset#image/gif
+a_images/surferbody.gif -text svneol=unset#image/gif
+a_images/surferchunk.gif -text svneol=unset#image/gif
+a_images/surferclaw.gif -text svneol=unset#image/gif
+a_images/surferdoghead.gif -text svneol=unset#image/gif
+a_images/surfergrasshopper.gif -text svneol=unset#image/gif
+a_images/surferpearl-old.gif -text svneol=unset#image/gif
+a_images/surferpearl.gif -text svneol=unset#image/gif
+a_images/surferpearl.ico -text svneol=unset#image/ico
+a_images/surfertail.gif -text svneol=unset#image/gif
+a_images/surfertip.gif -text svneol=unset#image/gif
+a_images/surfervortex.gif -text svneol=unset#image/gif
+a_images/tech-sliver.jpg -text svneol=unset#image/jpeg
+a_images/tech.jpg -text svneol=unset#image/jpeg
+a_images/teeth-candy.jpg -text svneol=unset#image/jpeg
+a_images/texas.GIF -text svneol=unset#image/gif
+a_images/u00d3.gif -text svneol=unset#image/gif
+a_images/u00d3.jpg -text svneol=unset#image/jpeg
+a_images/u00f3.gif -text svneol=unset#image/gif
+a_images/u00f3.jpg -text svneol=unset#image/jpeg
+a_images/u0104.gif -text svneol=unset#image/gif
+a_images/u0104.jpg -text svneol=unset#image/jpeg
+a_images/u0105.gif -text svneol=unset#image/gif
+a_images/u0105.jpg -text svneol=unset#image/jpeg
+a_images/u0106.gif -text svneol=unset#image/gif
+a_images/u0106.jpg -text svneol=unset#image/jpeg
+a_images/u0107.gif -text svneol=unset#image/gif
+a_images/u0107.jpg -text svneol=unset#image/jpeg
+a_images/u0118.gif -text svneol=unset#image/gif
+a_images/u0118.jpg -text svneol=unset#image/jpeg
+a_images/u0119.gif -text svneol=unset#image/gif
+a_images/u0119.jpg -text svneol=unset#image/jpeg
+a_images/u0141.gif -text svneol=unset#image/gif
+a_images/u0141.jpg -text svneol=unset#image/jpeg
+a_images/u0142.gif -text svneol=unset#image/gif
+a_images/u0142.jpg -text svneol=unset#image/jpeg
+a_images/u0143.gif -text svneol=unset#image/gif
+a_images/u0143.jpg -text svneol=unset#image/jpeg
+a_images/u0144.gif -text svneol=unset#image/gif
+a_images/u0144.jpg -text svneol=unset#image/jpeg
+a_images/u015a.gif -text svneol=unset#image/gif
+a_images/u015a.jpg -text svneol=unset#image/jpeg
+a_images/u015b.gif -text svneol=unset#image/gif
+a_images/u015b.jpg -text svneol=unset#image/jpeg
+a_images/u0179.gif -text svneol=unset#image/gif
+a_images/u0179.jpg -text svneol=unset#image/jpeg
+a_images/u017a.gif -text svneol=unset#image/gif
+a_images/u017a.jpg -text svneol=unset#image/jpeg
+a_images/under-sliver.jpg -text svneol=unset#image/jpeg
+a_images/under.jpg -text svneol=unset#image/jpeg
+a_images/violet.gif -text svneol=unset#image/gif
+a_images/welcome.gif -text svneol=unset#image/gif
+a_images/welcome14oct.gif -text svneol=unset#image/gif
+a_images/welcome22.gif -text svneol=unset#image/gif
+a_images/welcome22bis.gif -text svneol=unset#image/gif
+a_images/welcome3.gif -text svneol=unset#image/gif
+a_images/white1.gif -text svneol=unset#image/gif
+a_images/white1.ico -text svneol=unset#image/ico
+a_images/wild1.gif -text svneol=unset#image/gif
+a_images/wild2.gif -text svneol=unset#image/gif
+a_images/wild3.gif -text svneol=unset#image/gif
+a_images/wild4.gif -text svneol=unset#image/gif
+a_images/wild5.gif -text svneol=unset#image/gif
+a_images/wild6.gif -text svneol=unset#image/gif
+a_images/yellow1.gif -text svneol=unset#image/gif
+a_images/yo.gif -text svneol=unset#image/gif
+/accents.katja.html svneol=native#text/html
+agd-poems/KatjaCrista.html svneol=native#text/html
+agd-poems/KimCrista.html svneol=native#text/html
+agd-poems/LeeAnnCrista.html svneol=native#text/html
+agd-poems/MarekCrista.html svneol=native#text/html
+agd-poems/ThereseCrista.html svneol=native#text/html
+agd-poems/acm-def-def.html svneol=native#text/html
+agd-poems/alex-beirut-3.html svneol=native#text/html
+agd-poems/alexey-haibun.html svneol=native#text/html
+agd-poems/ann-foster-3.html svneol=native#text/html
+agd-poems/anna-evans.html svneol=native#text/html
+agd-poems/barry-spacks-2.html svneol=native#text/html
+agd-poems/blaise-3.html svneol=native#text/html
+agd-poems/blake.html svneol=native#text/html
+agd-poems/c-1.html svneol=native#text/html
+agd-poems/c-2.html svneol=native#text/html
+agd-poems/c-3.html svneol=native#text/html
+agd-poems/c-4.html svneol=native#text/html
+agd-poems/c-5.html svneol=native#text/html
+agd-poems/c-6.html svneol=native#text/html
+agd-poems/c-7.html svneol=native#text/html
+agd-poems/candypoem1.html svneol=native#text/html
+agd-poems/candypoem10.html svneol=native#text/html
+agd-poems/candypoem11.html svneol=native#text/html
+agd-poems/candypoem12.html svneol=native#text/html
+agd-poems/candypoem13.html svneol=native#text/html
+agd-poems/candypoem14.html svneol=native#text/html
+agd-poems/candypoem15.html svneol=native#text/html
+agd-poems/candypoem16.html svneol=native#text/html
+agd-poems/candypoem17.html svneol=native#text/html
+agd-poems/candypoem18.html svneol=native#text/html
+agd-poems/candypoem2.html svneol=native#text/html
+agd-poems/candypoem3.html svneol=native#text/html
+agd-poems/candypoem4.html svneol=native#text/html
+agd-poems/candypoem5.html svneol=native#text/html
+agd-poems/candypoem6.html svneol=native#text/html
+agd-poems/candypoem7.html svneol=native#text/html
+agd-poems/candypoem8.html svneol=native#text/html
+agd-poems/candypoem9.html svneol=native#text/html
+agd-poems/carla-perry-4.html svneol=native#text/html
+agd-poems/caron-blackjack.html svneol=native#text/html
+agd-poems/ch-1.html svneol=native#text/html
+agd-poems/ch-2.html svneol=native#text/html
+agd-poems/ch-3.html svneol=native#text/html
+agd-poems/ch-4.html svneol=native#text/html
+agd-poems/ch-5.html svneol=native#text/html
+agd-poems/ch-6.html svneol=native#text/html
+agd-poems/ch-7.html svneol=native#text/html
+agd-poems/ch-8.html svneol=native#text/html
+agd-poems/chrisl-bicycle.html svneol=native#text/html
+agd-poems/christina-connie.html svneol=native#text/html
+agd-poems/clara-garlic.html svneol=native#text/html
+agd-poems/connie-pos.html svneol=native#text/html
+agd-poems/cpoem1.html svneol=native#text/html
+agd-poems/cpoem2.html svneol=native#text/html
+agd-poems/cpoem3.html svneol=native#text/html
+agd-poems/cpoem4.html svneol=native#text/html
+agd-poems/cpoem5.html svneol=native#text/html
+agd-poems/cpoem6.html svneol=native#text/html
+agd-poems/cpoem7.html svneol=native#text/html
+agd-poems/dana-5.html svneol=native#text/html
+agd-poems/david-deifer.html svneol=native#text/html
+agd-poems/deb-letter.html svneol=native#text/html
+agd-poems/deb-ricks-cafe.html svneol=native#text/html
+agd-poems/douglas-clark.html svneol=native#text/html
+agd-poems/dpoem1.html svneol=native#text/html
+agd-poems/dpoem10.html svneol=native#text/html
+agd-poems/dpoem11.html svneol=native#text/html
+agd-poems/dpoem2.html svneol=native#text/html
+agd-poems/dpoem3.html svneol=native#text/html
+agd-poems/dpoem4.html svneol=native#text/html
+agd-poems/dpoem5.html svneol=native#text/html
+agd-poems/dpoem6.html svneol=native#text/html
+agd-poems/dpoem7.html svneol=native#text/html
+agd-poems/dpoem8.html svneol=native#text/html
+agd-poems/dpoem9.html svneol=native#text/html
+agd-poems/dreesen-loose-ends.html svneol=native#text/html
+agd-poems/e-sage-this-girl.html svneol=native#text/html
+agd-poems/eighth.html svneol=native#text/html
+agd-poems/eric-flight.html svneol=native#text/html
+agd-poems/eric-thomas.html svneol=native#text/html
+agd-poems/evan-sage.html svneol=native#text/html
+agd-poems/ew-1.html svneol=native#text/html
+agd-poems/ew-2.html svneol=native#text/html
+agd-poems/ew-3.html svneol=native#text/html
+agd-poems/ew-4.html svneol=native#text/html
+agd-poems/f-1.html svneol=native#text/html
+agd-poems/f-2.html svneol=native#text/html
+agd-poems/f-3.html svneol=native#text/html
+agd-poems/f-4.html svneol=native#text/html
+agd-poems/f-5.html svneol=native#text/html
+agd-poems/f-6.html svneol=native#text/html
+agd-poems/f-fridge.html svneol=native#text/html
+agd-poems/fahnel-crimson.html svneol=native#text/html
+agd-poems/fifth.html svneol=native#text/html
+agd-poems/first.html svneol=native#text/html
+agd-poems/fourth.html svneol=native#text/html
+agd-poems/fpoem1.html svneol=native#text/html
+agd-poems/fpoem2.html svneol=native#text/html
+agd-poems/fpoem3.html svneol=native#text/html
+agd-poems/fpoem4.html svneol=native#text/html
+agd-poems/frank-elizabeth.html svneol=native#text/html
+agd-poems/gabriel-nose.html svneol=native#text/html
+agd-poems/gretch-happy-new.html svneol=native#text/html
+agd-poems/heather-4.html svneol=native#text/html
+agd-poems/helen-2.html svneol=native#text/html
+agd-poems/helen-joan-of-arc.html svneol=native#text/html
+agd-poems/hillary-6.html svneol=native#text/html
+agd-poems/hillary-live-bait.html svneol=native#text/html
+agd-poems/hillary-spain.html svneol=native#text/html
+agd-poems/holly-boots.html svneol=native#text/html
+agd-poems/holly.html svneol=native#text/html
+agd-poems/hspoem1.html svneol=native#text/html
+agd-poems/hspoem2.html svneol=native#text/html
+agd-poems/hspoem3.html svneol=native#text/html
+agd-poems/hspoem4.html svneol=native#text/html
+agd-poems/hspoem5.html svneol=native#text/html
+agd-poems/hspoem6.html svneol=native#text/html
+agd-poems/hspoem7.html svneol=native#text/html
+agd-poems/hspoem8.html svneol=native#text/html
+agd-poems/jan-from1000.html svneol=native#text/html
+agd-poems/jan-montana.html svneol=native#text/html
+agd-poems/jar1.html svneol=native#text/html
+agd-poems/jar2.html svneol=native#text/html
+agd-poems/jar3.html svneol=native#text/html
+agd-poems/jar4.html svneol=native#text/html
+agd-poems/jar5.html svneol=native#text/html
+agd-poems/jar6.html svneol=native#text/html
+agd-poems/jar7.html svneol=native#text/html
+agd-poems/jar8.html svneol=native#text/html
+agd-poems/jar9.html svneol=native#text/html
+agd-poems/jenne-micale.html svneol=native#text/html
+agd-poems/jenne-ot-21.html svneol=native#text/html
+agd-poems/jenni-5.html svneol=native#text/html
+agd-poems/jenni-still.html svneol=native#text/html
+agd-poems/jenniffer-cherry.html svneol=native#text/html
+agd-poems/jewel-aggie.html svneol=native#text/html
+agd-poems/jewel-donne.html svneol=native#text/html
+agd-poems/jewel-jump.html svneol=native#text/html
+agd-poems/jlesh-i-p.html svneol=native#text/html
+agd-poems/john-s-3.html svneol=native#text/html
+agd-poems/jon-erickson.html svneol=native#text/html
+agd-poems/jon-praise-of-science.html svneol=native#text/html
+agd-poems/julie-sch-oldwoman.html svneol=native#text/html
+agd-poems/k-1.html svneol=native#text/html
+agd-poems/k-2.html svneol=native#text/html
+agd-poems/k-3.html svneol=native#text/html
+agd-poems/k-4.html svneol=native#text/html
+agd-poems/k-to-a.html svneol=native#text/html
+agd-poems/karen-h-annemarie.html svneol=native#text/html
+agd-poems/karen-mar97.html svneol=native#text/html
+agd-poems/karen-t-pennies.html svneol=native#text/html
+agd-poems/kat-aggie.html svneol=native#text/html
+agd-poems/kat-sonnets.html svneol=native#text/html
+agd-poems/kathleen-n-work.html svneol=native#text/html
+agd-poems/katja-true.html svneol=native#text/html
+agd-poems/keiko-essay.html svneol=native#text/html
+agd-poems/keiko-kmart.html svneol=native#text/html
+agd-poems/ken-lost-child.html svneol=native#text/html
+agd-poems/kim-hodges.html svneol=native#text/html
+agd-poems/kim-magdalene.html svneol=native#text/html
+agd-poems/kristine-jan.html svneol=native#text/html
+agd-poems/ladybug-2.html svneol=native#text/html
+agd-poems/lee-apo-walmart.html svneol=native#text/html
+agd-poems/leeann-aprils-fool.html svneol=native#text/html
+agd-poems/leeann-we-bury.html svneol=native#text/html
+agd-poems/lisa-brown.html svneol=native#text/html
+agd-poems/liz-aggie.html svneol=native#text/html
+agd-poems/liz-how-garden.html svneol=native#text/html
+agd-poems/map1.html svneol=native#text/html
+agd-poems/map2.html svneol=native#text/html
+agd-poems/map3.html svneol=native#text/html
+agd-poems/map4.html svneol=native#text/html
+agd-poems/map5.html svneol=native#text/html
+agd-poems/map6.html svneol=native#text/html
+agd-poems/marek-goodbyes.html svneol=native#text/html
+agd-poems/marek-still-here.html svneol=native#text/html
+agd-poems/marg-daughter.html svneol=native#text/html
+agd-poems/marie-cards.html svneol=native#text/html
+agd-poems/marie-coffin.html svneol=native#text/html
+agd-poems/mark-stone-OH.html svneol=native#text/html
+agd-poems/mere-f-t.html svneol=native#text/html
+agd-poems/mere-no-nuns.html svneol=native#text/html
+agd-poems/michael-estabrook-bis.html svneol=native#text/html
+agd-poems/michael-estabrook.html svneol=native#text/html
+agd-poems/ms-1.html svneol=native#text/html
+agd-poems/ms-10.html svneol=native#text/html
+agd-poems/ms-11.html svneol=native#text/html
+agd-poems/ms-12.html svneol=native#text/html
+agd-poems/ms-13.html svneol=native#text/html
+agd-poems/ms-14.html svneol=native#text/html
+agd-poems/ms-2.html svneol=native#text/html
+agd-poems/ms-3.html svneol=native#text/html
+agd-poems/ms-4.html svneol=native#text/html
+agd-poems/ms-5.html svneol=native#text/html
+agd-poems/ms-6.html svneol=native#text/html
+agd-poems/ms-7.html svneol=native#text/html
+agd-poems/ms-8.html svneol=native#text/html
+agd-poems/ms-9.html svneol=native#text/html
+agd-poems/naval1.html svneol=native#text/html
+agd-poems/naval10.html svneol=native#text/html
+agd-poems/naval11.html svneol=native#text/html
+agd-poems/naval2.html svneol=native#text/html
+agd-poems/naval3.html svneol=native#text/html
+agd-poems/naval4.html svneol=native#text/html
+agd-poems/naval5.html svneol=native#text/html
+agd-poems/naval6.html svneol=native#text/html
+agd-poems/naval7.html svneol=native#text/html
+agd-poems/naval8.html svneol=native#text/html
+agd-poems/naval9.html svneol=native#text/html
+agd-poems/nelson.html svneol=native#text/html
+agd-poems/ninth.html svneol=native#text/html
+agd-poems/no-1.html svneol=native#text/html
+agd-poems/no-2.html svneol=native#text/html
+agd-poems/no-3.html svneol=native#text/html
+agd-poems/p-1.html svneol=native#text/html
+agd-poems/p-2.html svneol=native#text/html
+agd-poems/p-3.html svneol=native#text/html
+agd-poems/p-4.html svneol=native#text/html
+agd-poems/p-5.html svneol=native#text/html
+agd-poems/p-6.html svneol=native#text/html
+agd-poems/p-7.html svneol=native#text/html
+agd-poems/p-8.html svneol=native#text/html
+agd-poems/p-9.html svneol=native#text/html
+agd-poems/p-s-1.html svneol=native#text/html
+agd-poems/p-s-2.html svneol=native#text/html
+agd-poems/p-s-3.html svneol=native#text/html
+agd-poems/p-s-4.html svneol=native#text/html
+agd-poems/p-s-5.html svneol=native#text/html
+agd-poems/p-s-6.html svneol=native#text/html
+agd-poems/p-s-7.html svneol=native#text/html
+agd-poems/p-s-8.html svneol=native#text/html
+agd-poems/p-s-9.html svneol=native#text/html
+agd-poems/paul-6-haiku.html svneol=native#text/html
+agd-poems/peter-horn.html svneol=native#text/html
+agd-poems/r-fein-last.html svneol=native#text/html
+agd-poems/ray-easter.html svneol=native#text/html
+agd-poems/ray-f-g.html svneol=native#text/html
+agd-poems/ray-h-sylvia.html svneol=native#text/html
+agd-poems/ray-moon.html svneol=native#text/html
+agd-poems/renay-driving.html svneol=native#text/html
+agd-poems/renay-g.html svneol=native#text/html
+agd-poems/renay-wash-bitter-moon.html svneol=native#text/html
+agd-poems/renetta.html svneol=native#text/html
+agd-poems/rudd.html svneol=native#text/html
+agd-poems/ryan-meal-ticket.html svneol=native#text/html
+agd-poems/s-james-belvedere.html svneol=native#text/html
+agd-poems/scott-2-poems.html svneol=native#text/html
+agd-poems/second.html svneol=native#text/html
+agd-poems/seventh.html svneol=native#text/html
+agd-poems/shelle-agnieszka.html svneol=native#text/html
+agd-poems/shelle-sleep.html svneol=native#text/html
+agd-poems/simon-l-yachts.html svneol=native#text/html
+agd-poems/sixth.html svneol=native#text/html
+agd-poems/susan-j-belvedere.html svneol=native#text/html
+agd-poems/susan-stranded.html svneol=native#text/html
+agd-poems/therese-eve.html svneol=native#text/html
+agd-poems/therese-sappho.html svneol=native#text/html
+agd-poems/therese-visit.html svneol=native#text/html
+agd-poems/third.html svneol=native#text/html
+agd-poems/troy-keep.html svneol=native#text/html
+agd-poems/twelve.html svneol=native#text/html
+agd-poems/virgil-boxes.html svneol=native#text/html
+agd-poems/wbh-4-poems.html svneol=native#text/html
+agd-poems/wlod-haiku.html svneol=native#text/html
+/agnieszka.html svneol=native#text/html
+/alan_bio.html svneol=native#text/html
+/alexey_bio.html svneol=native#text/html
+/anotherGreen.html svneol=native#text/html
+/asgpNaked.html svneol=native#text/html
+/blue1.html svneol=native#text/html
+/body-parts.katja.html svneol=native#text/html
+/broadsides.html svneol=native#text/html
+broadsides/broadside-w.pdf -text svneol=unset#application/pdf
+broadsides/chaffin3.pdf -text svneol=unset#application/pdf
+broadsides/deb.pdf -text svneol=unset#application/pdf
+broadsides/jay-ferrari-coffee.pdf -text svneol=unset#application/pdf
+broadsides/jay-ferrari-laundry.pdf -text svneol=unset#application/pdf
+broadsides/jen-jensen.pdf -text svneol=unset#application/pdf
+broadsides/jenni.pdf -text svneol=unset#application/pdf
+broadsides/karen.pdf -text svneol=unset#application/pdf
+broadsides/katja.pdf -text svneol=unset#application/pdf
+broadsides/kim.pdf -text svneol=unset#application/pdf
+broadsides/leeann.pdf -text svneol=unset#application/pdf
+broadsides/limpets.pdf -text svneol=unset#application/pdf
+broadsides/marek.pdf -text svneol=unset#application/pdf
+broadsides/mere.pdf -text svneol=unset#application/pdf
+broadsides/nelson.pdf -text svneol=unset#application/pdf
+broadsides/paul.pdf -text svneol=unset#application/pdf
+broadsides/ray.pdf -text svneol=unset#application/pdf
+broadsides/renay.pdf -text svneol=unset#application/pdf
+/candy.html svneol=native#text/html
+/catalog.html svneol=native#text/html
+/chapbook.html svneol=native#text/html
+/chaptext.html svneol=native#text/html
+/charlie-nojavascript.html svneol=native#text/html
+/charlie.html svneol=native#text/html
+/charm.html svneol=native#text/html
+/chicago.html svneol=native#text/html
+/companion.html svneol=native#text/html
+/crista.html svneol=native#text/html
+/deborah_kilgore_bio.html svneol=native#text/html
+/dolphin.html svneol=native#text/html
+/done-undone.katja.html svneol=native#text/html
+/doug_bio.html svneol=native#text/html
+/east-meets-west.html svneol=native#text/html
+/facePage.html svneol=native#text/html
+/fate.html svneol=native#text/html
+/favicon.ico -text svneol=unset#image/ico
+/feedback.html svneol=native#text/html
+/fired.html svneol=native#text/html
+/flirting.katja.html svneol=native#text/html
+/green1.html svneol=native#text/html
+/gunmetal.html svneol=native#text/html
+/hisherstory.html svneol=native#text/html
+/hopi-silver.html svneol=native#text/html
+/horse.html svneol=native#text/html
+/how-to-order.html svneol=native#text/html
+/howtosubmit.html svneol=native#text/html
+/illinois-retail-registration.html svneol=native#text/html
+images/3carrots.gif -text svneol=unset#image/gif
+images/5yearold.gif -text svneol=unset#image/gif
+images/ALEX_Icon.gif -text svneol=unset#image/gif
+images/ASGP2.ico -text svneol=unset#image/ico
+images/ASGP2.png -text svneol=unset#image/png
+images/AgD10_Icon.jpg -text svneol=unset#image/jpeg
+images/AgD11_Icon.jpg -text svneol=unset#image/jpeg
+images/AgD12_Icon.jpg -text svneol=unset#image/jpeg
+images/AgD13_Icon.gif -text svneol=unset#image/gif
+images/AgD2-3_Icon.gif -text svneol=unset#image/gif
+images/AgD4_Icon.gif -text svneol=unset#image/gif
+images/AgD5_Icon.jpg -text svneol=unset#image/jpeg
+images/AgD6_Icon.jpg -text svneol=unset#image/jpeg
+images/AgD7_Icon.jpg -text svneol=unset#image/jpeg
+images/AgD9_Icon.jpg -text svneol=unset#image/jpeg
+images/AgDIcon.jpg -text svneol=unset#image/jpeg
+images/AgDIndex.gif -text svneol=unset#image/gif
+images/Agd8_Icon.jpg -text svneol=unset#image/jpeg
+images/BlackHare.gif -text svneol=unset#image/gif
+images/BlackHare_Icon.jpg -text svneol=unset#image/jpeg
+images/BlackHare_sm.gif -text svneol=unset#image/gif
+images/HB_Icon.gif -text svneol=unset#image/gif
+images/Issue1AgD.jpg -text svneol=unset#image/jpeg
+images/LCM_Icon.gif -text svneol=unset#image/gif
+images/LeftHand.jpg -text svneol=unset#image/jpeg
+images/LeftHand_Icon.jpg -text svneol=unset#image/jpeg
+images/LeftHand_sm.jpg -text svneol=unset#image/jpeg
+images/MyMask.jpg -text svneol=unset#image/jpeg
+images/MyMask_Icon.jpg -text svneol=unset#image/jpeg
+images/MyMask_sm.jpg -text svneol=unset#image/jpeg
+images/NM_Icon.gif -text svneol=unset#image/gif
+images/OCD_Icon.gif -text svneol=unset#image/gif
+images/PP_Icon.gif -text svneol=unset#image/gif
+images/Q_Icon.gif -text svneol=unset#image/gif
+images/REN_Icon.gif -text svneol=unset#image/gif
+images/SJ_Icon.gif -text svneol=unset#image/gif
+images/Strings.jpg -text svneol=unset#image/jpeg
+images/Strings_Icon.jpg -text svneol=unset#image/jpeg
+images/Strings_sm.jpg -text svneol=unset#image/jpeg
+images/TL_Icon.gif -text svneol=unset#image/gif
+images/TS_Icon.gif -text svneol=unset#image/gif
+images/UP_Icon.gif -text svneol=unset#image/gif
+images/ag2-3Cover.jpg -text svneol=unset#image/jpeg
+images/ag2-3Cover_sm.jpg -text svneol=unset#image/jpeg
+images/ag4Cover.jpg -text svneol=unset#image/jpeg
+images/ag4Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd10Cover.jpg -text svneol=unset#image/jpeg
+images/agd10Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd11Cover.jpg -text svneol=unset#image/jpeg
+images/agd11Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd12Cover.jpg -text svneol=unset#image/jpeg
+images/agd12Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd13Cover.jpg -text svneol=unset#image/jpeg
+images/agd13Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd5Cover.jpg -text svneol=unset#image/jpeg
+images/agd5Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd6Cover.jpg -text svneol=unset#image/jpeg
+images/agd6Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd7Cover.jpg -text svneol=unset#image/jpeg
+images/agd7Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd8Cover.jpg -text svneol=unset#image/jpeg
+images/agd8Cover_sm.jpg -text svneol=unset#image/jpeg
+images/agd9Cover.jpg -text svneol=unset#image/jpeg
+images/agd9Cover_sm.jpg -text svneol=unset#image/jpeg
+images/alexeyCover.gif -text svneol=unset#image/gif
+images/alexeyCover_sm.gif -text svneol=unset#image/gif
+images/alexeyOnion2.jpg -text svneol=unset#image/jpeg
+images/amazon-in-assoc2.gif -text svneol=unset#image/gif
+images/amazon-logo_micro_bw.gif -text svneol=unset#image/gif
+images/amazon-smlogo.gif -text svneol=unset#image/gif
+images/birthdayCake.gif -text svneol=unset#image/gif
+images/bluenote.gif -text svneol=unset#image/gif
+images/book2.gif -text svneol=unset#image/gif
+images/color-karen.gif -text svneol=unset#image/gif
+images/compass.gif -text svneol=unset#image/gif
+images/coverart.jpeg -text svneol=unset#image/jpeg
+images/coverart_sm.jpeg -text svneol=unset#image/jpeg
+images/crayons.gif -text svneol=unset#image/gif
+images/cupid.gif -text svneol=unset#image/gif
+images/dougCover.gif -text svneol=unset#image/gif
+images/dougCover_sm.gif -text svneol=unset#image/gif
+images/fat-plane.gif -text svneol=unset#image/gif
+images/favicon.ico -text svneol=unset#image/ico
+images/flowerPots.gif -text svneol=unset#image/gif
+images/hands.jpeg -text svneol=unset#image/jpeg
+images/home.gif -text svneol=unset#image/gif
+images/house-red-wall.gif -text svneol=unset#image/gif
+images/house.gif -text svneol=unset#image/gif
+images/illinois-2007-ASGP-CoR-500.jpg -text svneol=unset#image/jpeg
+images/illinois-retail-certificate.gif -text svneol=unset#image/gif
+images/jalanCover.gif -text svneol=unset#image/gif
+images/jalanCover_sm.gif -text svneol=unset#image/gif
+images/jeffreyCover.gif -text svneol=unset#image/gif
+images/jeffreyCover_sm.gif -text svneol=unset#image/gif
+images/jesseCover.gif -text svneol=unset#image/gif
+images/jesseCover_sm.gif -text svneol=unset#image/gif
+images/karenCover.jpg -text svneol=unset#image/jpeg
+images/karenCover_sm.jpg -text svneol=unset#image/jpeg
+images/ladybug.gif -text svneol=unset#image/gif
+images/large_asgp.jpeg -text svneol=unset#image/jpeg
+images/leeann2Cover.gif -text svneol=unset#image/gif
+images/leeann2Cover_sm.gif -text svneol=unset#image/gif
+images/leeannCover.gif -text svneol=unset#image/gif
+images/leeannCover_sm.gif -text svneol=unset#image/gif
+images/light.jpeg -text svneol=unset#image/jpeg
+images/lobby.gif -text svneol=unset#image/gif
+images/naked.gif -text svneol=unset#image/gif
+images/naked_sm.gif -text svneol=unset#image/gif
+images/next.gif -text svneol=unset#image/gif
+images/north.gif -text svneol=unset#image/gif
+images/page-button.gif -text svneol=unset#image/gif
+images/page-button2.gif -text svneol=unset#image/gif
+images/paulCover.gif -text svneol=unset#image/gif
+images/paulCover_sm.gif -text svneol=unset#image/gif
+images/pointing.gif -text svneol=unset#image/gif
+images/previous.gif -text svneol=unset#image/gif
+images/purple-marker.gif -text svneol=unset#image/gif
+images/red-school.gif -text svneol=unset#image/gif
+images/redcliffs.jpeg -text svneol=unset#image/jpeg
+images/renay-kitchen-kolor.gif -text svneol=unset#image/gif
+images/renayCover.gif -text svneol=unset#image/gif
+images/renayCover_sm.gif -text svneol=unset#image/gif
+images/return-l.gif -text svneol=unset#image/gif
+images/rib_trn.gif -text svneol=unset#image/gif
+images/small_asgp.gif -text svneol=unset#image/gif
+images/south.gif -text svneol=unset#image/gif
+images/southEast-helmet.gif -text svneol=unset#image/gif
+images/southEast.gif -text svneol=unset#image/gif
+images/southWest.gif -text svneol=unset#image/gif
+images/tile.gif -text svneol=unset#image/gif
+images/tile19jun00.jpg -text svneol=unset#image/jpeg
+images/utah-canyonlands1995.jpg -text svneol=unset#image/jpeg
+images/west.gif -text svneol=unset#image/gif
 /index.html svneol=native#text/html
-new-images/new-room-arches-too.JPG -text
-new-images/new-room-arches.JPG -text
-new-images/new-room-blank.GIF -text
-new-images/new-room-candy-fuzz.JPG -text
-new-images/new-room-dervish.JPG -text
-new-images/new-room-motion.JPG -text
-new-images/new-room-square.JPG -text
-new-images/new-room-tiles.JPG -text
-new-images/new-room-vertigo.JPG -text
-new-images/new-room.JPG -text
-pearls/aggie-A.GIF -text
-pearls/aggie-a2.GIF -text
-pearls/aggie-e.GIF -text
-pearls/aggie-g.GIF -text
-pearls/aggie-i.GIF -text
-pearls/aggie-k.GIF -text
-pearls/aggie-n.GIF -text
-pearls/aggie-s.GIF -text
-pearls/aggie-z.GIF -text
-pearls/blue1.GIF -text
-pearls/blue3.gif -text
-pearls/blue4.gif -text
-pearls/blue5.gif -text
-pearls/coral1.gif -text
-pearls/coral2.gif -text
-pearls/green1.GIF -text
-pearls/green2.gif -text
-pearls/green3.gif -text
-pearls/pink1.gif -text
-pearls/pink2.gif -text
-pearls/pink3.gif -text
-pearls/pink4.gif -text
-pearls/pretty1.gif -text
-pearls/white1.gif -text
-pearls/white2.gif -text
-pearls/white3.gif -text
-pearls/yellow1.gif -text
-pearls/yellow2.gif -text
-pearls/yellow3.gif -text
-pearls/yellow4.gif -text
-/poetsmarket.jpg -text
-textures/beigePap.jpg -text
-textures/blue-glyph.jpg -text
-textures/brick1.gif -text
-textures/brick2.gif -text
-textures/darksky.gif -text
-textures/gray_til.gif -text
-textures/gray_til1.gif -text
-textures/greenFiber.jpg -text
-textures/greenmask.gif -text
-textures/map.jpg -text
-textures/p-wallpaper.jpg -text
-textures/pinkLilies.jpeg -text
-textures/plaster.jpg -text
-textures/redWave.jpg -text
-textures/surfer.jpg -text
-textures/white1Room.jpg -text
-textures/whiteSatin.jpg -text
-textures/whiteSatin2.jpg -text
-textures/whiteSatin3.jpg -text
-textures/whiteSatin4.jpg -text
-webstats/stats-1-13-2002.html.gz -text
-webstats/stats-1-20-2002.html.gz -text
-webstats/stats-1-27-2002.html.gz -text
-webstats/stats-1-6-2002.html.gz -text
-webstats/stats-10-28-2001.html.gz -text
-webstats/stats-11-11-2001.html.gz -text
-webstats/stats-11-18-2001.html.gz -text
-webstats/stats-11-25-2001.html.gz -text
-webstats/stats-11-4-2001.html.gz -text
-webstats/stats-12-16-2001.html.gz -text
-webstats/stats-12-2-2001.html.gz -text
-webstats/stats-12-23-2001.html.gz -text
-webstats/stats-12-30-2001.html.gz -text
-webstats/stats-12-9-2001.html.gz -text
-webstats/stats-2-10-2002.html.gz -text
-webstats/stats-2-17-2002.html.gz -text
-webstats/stats-2-24-2002.html.gz -text
-webstats/stats-2-3-2002.html.gz -text
-webstats/stats-3-10-2002.html.gz -text
-webstats/stats-3-17-2002.html.gz -text
-webstats/stats-3-24-2002.html.gz -text
-webstats/stats-3-3-2002.html.gz -text
-webstats/stats-3-31-2002.html.gz -text
-webstats/stats-4-14-2002.html.gz -text
-webstats/stats-4-21-2002.html.gz -text
-webstats/stats-4-28-2002.html.gz -text
-webstats/stats-4-7-2002.html.gz -text
-webstats/stats-5-12-2002.html.gz -text
-webstats/stats-5-19-2002.html.gz -text
-webstats/stats-5-26-2002.html.gz -text
-webstats/stats-5-5-2002.html.gz -text
-webstats/stats-6-16-2002.html.gz -text
-webstats/stats-6-2-2002.html.gz -text
-webstats/stats-6-23-2002.html.gz -text
-webstats/stats-6-30-2002.html.gz -text
-webstats/stats-6-9-2002.html.gz -text
-webstats/stats-7-14-2002.html.gz -text
-webstats/stats-7-21-2002.html.gz -text
-webstats/stats-7-28-2002.html.gz -text
-webstats/stats-7-7-2002.html.gz -text
-webstats/stats-8-11-2002.html.gz -text
-webstats/stats-8-18-2002.html.gz -text
-webstats/stats-8-4-2002.html.gz -text
+/internet.html svneol=native#text/html
+/jeffrey_bio.html svneol=native#text/html
+/jesse_bio.html svneol=native#text/html
+/karen_bio.html svneol=native#text/html
+/katjas-mousepad.html svneol=native#text/html
+/krawczyk.html svneol=native#text/html
+/leeann_bio.html svneol=native#text/html
+/links.html svneol=native#text/html
+/magnets.html svneol=native#text/html
+/maps.html svneol=native#text/html
+/marek_bio.html svneol=native#text/html
+/mere_bio.html svneol=native#text/html
+/mermaid.html svneol=native#text/html
+/mission.html svneol=native#text/html
+/ms-hair.html svneol=native#text/html
+/my-good-name.html svneol=native#text/html
+/natalie.html svneol=native#text/html
+/naval.html svneol=native#text/html
+/neon.html svneol=native#text/html
+new-images/new-room-arches-too.JPG -text svneol=unset#image/jpeg
+new-images/new-room-arches.JPG -text svneol=unset#image/jpeg
+new-images/new-room-blank.GIF -text svneol=unset#image/gif
+new-images/new-room-candy-fuzz.JPG -text svneol=unset#image/jpeg
+new-images/new-room-dervish.JPG -text svneol=unset#image/jpeg
+new-images/new-room-motion.JPG -text svneol=unset#image/jpeg
+new-images/new-room-square.JPG -text svneol=unset#image/jpeg
+new-images/new-room-tiles.JPG -text svneol=unset#image/jpeg
+new-images/new-room-vertigo.JPG -text svneol=unset#image/jpeg
+new-images/new-room.JPG -text svneol=unset#image/jpeg
+/new-room.html svneol=native#text/html
+/no-words.html svneol=native#text/html
+/nosy.html svneol=native#text/html
+/oma.katja.html svneol=native#text/html
+/on-the-wall.html svneol=native#text/html
+/over-out.katja.html svneol=native#text/html
+/paul_bio.html svneol=native#text/html
+/paul_brooke_bio.html svneol=native#text/html
+pearls/aggie-A.GIF -text svneol=unset#image/gif
+pearls/aggie-a2.GIF -text svneol=unset#image/gif
+pearls/aggie-e.GIF -text svneol=unset#image/gif
+pearls/aggie-g.GIF -text svneol=unset#image/gif
+pearls/aggie-i.GIF -text svneol=unset#image/gif
+pearls/aggie-k.GIF -text svneol=unset#image/gif
+pearls/aggie-n.GIF -text svneol=unset#image/gif
+pearls/aggie-s.GIF -text svneol=unset#image/gif
+pearls/aggie-z.GIF -text svneol=unset#image/gif
+pearls/blue1.GIF -text svneol=unset#image/gif
+pearls/blue3.gif -text svneol=unset#image/gif
+pearls/blue4.gif -text svneol=unset#image/gif
+pearls/blue5.gif -text svneol=unset#image/gif
+pearls/coral1.gif -text svneol=unset#image/gif
+pearls/coral2.gif -text svneol=unset#image/gif
+pearls/green1.GIF -text svneol=unset#image/gif
+pearls/green2.gif -text svneol=unset#image/gif
+pearls/green3.gif -text svneol=unset#image/gif
+pearls/pink1.gif -text svneol=unset#image/gif
+pearls/pink2.gif -text svneol=unset#image/gif
+pearls/pink3.gif -text svneol=unset#image/gif
+pearls/pink4.gif -text svneol=unset#image/gif
+pearls/pretty1.gif -text svneol=unset#image/gif
+pearls/white1.gif -text svneol=unset#image/gif
+pearls/white2.gif -text svneol=unset#image/gif
+pearls/white3.gif -text svneol=unset#image/gif
+pearls/yellow1.gif -text svneol=unset#image/gif
+pearls/yellow2.gif -text svneol=unset#image/gif
+pearls/yellow3.gif -text svneol=unset#image/gif
+pearls/yellow4.gif -text svneol=unset#image/gif
+/poetsmarket.jpg -text svneol=unset#image/jpeg
+/policies.html svneol=native#text/html
+/port-starboard.html svneol=native#text/html
+/port-starboard2.html svneol=native#text/html
+/powell.html svneol=native#text/html
+/prettyprettypretty.html svneol=native#text/html
+/red1.html svneol=native#text/html
+/renay_bio.html svneol=native#text/html
+/salacious.html svneol=native#text/html
+/sappho.html svneol=native#text/html
+/software.html svneol=native#text/html
+/souls.html svneol=native#text/html
+/style_charlie.css svneol=native#text/css
+/surfer.html svneol=native#text/html
+/swiss.html svneol=native#text/html
+textures/beigePap.jpg -text svneol=unset#image/jpeg
+textures/blue-glyph.jpg -text svneol=unset#image/jpeg
+textures/brick1.gif -text svneol=unset#image/gif
+textures/brick2.gif -text svneol=unset#image/gif
+textures/darksky.gif -text svneol=unset#image/gif
+textures/gray_til.gif -text svneol=unset#image/gif
+textures/gray_til1.gif -text svneol=unset#image/gif
+textures/greenFiber.jpg -text svneol=unset#image/jpeg
+textures/greenmask.gif -text svneol=unset#image/gif
+textures/map.jpg -text svneol=unset#image/jpeg
+textures/p-wallpaper.jpg -text svneol=unset#image/jpeg
+textures/pinkLilies.jpeg -text svneol=unset#image/jpeg
+textures/plaster.jpg -text svneol=unset#image/jpeg
+textures/redWave.jpg -text svneol=unset#image/jpeg
+textures/surfer.jpg -text svneol=unset#image/jpeg
+textures/white1Room.jpg -text svneol=unset#image/jpeg
+textures/whiteSatin.jpg -text svneol=unset#image/jpeg
+textures/whiteSatin2.jpg -text svneol=unset#image/jpeg
+textures/whiteSatin3.jpg -text svneol=unset#image/jpeg
+textures/whiteSatin4.jpg -text svneol=unset#image/jpeg
+/therese_bio.html svneol=native#text/html
+/three.html svneol=native#text/html
+/tomatoRed.html svneol=native#text/html
+/utah.katja.html svneol=native#text/html
+/voice.html svneol=native#text/html
+/way-back-home.html svneol=native#text/html
+webstats/distinct-hosts-jun-oct-2001.txt svneol=native#text/plain
+webstats/stats-1-13-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-1-20-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-1-27-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-1-6-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-10-28-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-11-11-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-11-18-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-11-25-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-11-4-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-12-16-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-12-2-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-12-23-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-12-30-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-12-9-2001.html.gz -text svneol=unset#application/gzip
+webstats/stats-2-10-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-2-17-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-2-24-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-2-3-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-3-10-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-3-17-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-3-24-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-3-3-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-3-31-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-4-14-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-4-21-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-4-28-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-4-7-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-5-12-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-5-19-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-5-26-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-5-5-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-6-16-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-6-2-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-6-23-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-6-30-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-6-9-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-7-14-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-7-21-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-7-28-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-7-7-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-8-11-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-8-18-2002.html.gz -text svneol=unset#application/gzip
+webstats/stats-8-4-2002.html.gz -text svneol=unset#application/gzip
+/white1.html svneol=native#text/html
