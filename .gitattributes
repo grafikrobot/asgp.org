@@ -723,6 +723,7 @@ broadsides/renay.pdf -text svneol=unset#application/pdf
 /feedback.html -text
 /fired.html svneol=native#text/html
 /flirting.katja.html svneol=native#text/html
+/googlebcb870f7b4093d42.html -text
 /green1.html svneol=native#text/html
 /gunmetal.html svneol=native#text/html
 /hisherstory.html svneol=native#text/html
