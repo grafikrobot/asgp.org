@@ -676,14 +676,14 @@ agd-poems/twelve.html svneol=native#text/html
 agd-poems/virgil-boxes.html svneol=native#text/html
 agd-poems/wbh-4-poems.html svneol=native#text/html
 agd-poems/wlod-haiku.html svneol=native#text/html
-/agnieszka.html svneol=native#text/html
+/agnieszka.html -text
 /alan_bio.html svneol=native#text/html
 /alexey_bio.html svneol=native#text/html
 /anotherGreen.html svneol=native#text/html
 /asgpNaked.html svneol=native#text/html
 /blue1.html svneol=native#text/html
 /body-parts.katja.html svneol=native#text/html
-/broadsides.html svneol=native#text/html
+/broadsides.html -text
 broadsides/broadside-w.pdf -text svneol=unset#application/pdf
 broadsides/chaffin3.pdf -text svneol=unset#application/pdf
 broadsides/deb.pdf -text svneol=unset#application/pdf
@@ -703,9 +703,9 @@ broadsides/paul.pdf -text svneol=unset#application/pdf
 broadsides/ray.pdf -text svneol=unset#application/pdf
 broadsides/renay.pdf -text svneol=unset#application/pdf
 /candy.html svneol=native#text/html
-/catalog.html svneol=native#text/html
-/chapbook.html svneol=native#text/html
-/chaptext.html svneol=native#text/html
+/catalog.html -text
+/chapbook.html -text
+/chaptext.html -text
 /charlie-nojavascript.html svneol=native#text/html
 /charlie.html svneol=native#text/html
 /charm.html svneol=native#text/html
@@ -720,7 +720,7 @@ broadsides/renay.pdf -text svneol=unset#application/pdf
 /facePage.html svneol=native#text/html
 /fate.html svneol=native#text/html
 /favicon.ico -text svneol=unset#image/ico
-/feedback.html svneol=native#text/html
+/feedback.html -text
 /fired.html svneol=native#text/html
 /flirting.katja.html svneol=native#text/html
 /green1.html svneol=native#text/html
@@ -729,7 +729,7 @@ broadsides/renay.pdf -text svneol=unset#application/pdf
 /hopi-silver.html svneol=native#text/html
 /horse.html svneol=native#text/html
 /how-to-order.html svneol=native#text/html
-/howtosubmit.html svneol=native#text/html
+/howtosubmit.html -text
 /illinois-retail-registration.html svneol=native#text/html
 images/3carrots.gif -text svneol=unset#image/gif
 images/5yearold.gif -text svneol=unset#image/gif
@@ -864,7 +864,7 @@ images/tile.gif -text svneol=unset#image/gif
 images/tile19jun00.jpg -text svneol=unset#image/jpeg
 images/utah-canyonlands1995.jpg -text svneol=unset#image/jpeg
 images/west.gif -text svneol=unset#image/gif
-/index.html svneol=native#text/html
+/index.html -text
 /internet.html svneol=native#text/html
 /jeffrey_bio.html svneol=native#text/html
 /jesse_bio.html svneol=native#text/html
@@ -872,13 +872,13 @@ images/west.gif -text svneol=unset#image/gif
 /katjas-mousepad.html svneol=native#text/html
 /krawczyk.html svneol=native#text/html
 /leeann_bio.html svneol=native#text/html
-/links.html svneol=native#text/html
+/links.html -text
 /magnets.html svneol=native#text/html
 /maps.html svneol=native#text/html
 /marek_bio.html svneol=native#text/html
 /mere_bio.html svneol=native#text/html
 /mermaid.html svneol=native#text/html
-/mission.html svneol=native#text/html
+/mission.html -text
 /ms-hair.html svneol=native#text/html
 /my-good-name.html svneol=native#text/html
 /natalie.html svneol=native#text/html
@@ -933,7 +933,7 @@ pearls/yellow2.gif -text svneol=unset#image/gif
 pearls/yellow3.gif -text svneol=unset#image/gif
 pearls/yellow4.gif -text svneol=unset#image/gif
 /poetsmarket.jpg -text svneol=unset#image/jpeg
-/policies.html svneol=native#text/html
+/policies.html -text
 /port-starboard.html svneol=native#text/html
 /port-starboard2.html svneol=native#text/html
 /powell.html svneol=native#text/html
@@ -942,7 +942,7 @@ pearls/yellow4.gif -text svneol=unset#image/gif
 /renay_bio.html svneol=native#text/html
 /salacious.html svneol=native#text/html
 /sappho.html svneol=native#text/html
-/software.html svneol=native#text/html
+/software.html -text
 /souls.html svneol=native#text/html
 /style_charlie.css svneol=native#text/css
 /surfer.html svneol=native#text/html
