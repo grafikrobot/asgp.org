@@ -9,7 +9,7 @@
 /AgD13-final.pdf -text svneol=unset#application/pdf
 /AgD13-print.pdf -text svneol=unset#application/pdf
 /AgD13.pdf -text svneol=unset#application/pdf
-/AgDIndex.html svneol=native#text/html
+/AgDIndex.html -text
 /Alexey.html svneol=native#text/html
 /BlackHare.html svneol=native#text/html
 /Canadian.html svneol=native#text/html
