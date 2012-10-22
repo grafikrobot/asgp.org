@@ -730,7 +730,7 @@ broadsides/renay.pdf -text svneol=unset#application/pdf
 /hisherstory.html svneol=native#text/html
 /hopi-silver.html svneol=native#text/html
 /horse.html svneol=native#text/html
-/how-to-order.html svneol=native#text/html
+/how-to-order.html -text
 /howtosubmit.html -text
 /illinois-retail-registration.html svneol=native#text/html
 images/3carrots.gif -text svneol=unset#image/gif
