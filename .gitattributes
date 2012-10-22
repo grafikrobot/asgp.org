@@ -872,7 +872,7 @@ images/west.gif -text svneol=unset#image/gif
 /jesse_bio.html svneol=native#text/html
 /karen_bio.html svneol=native#text/html
 /katjas-mousepad.html svneol=native#text/html
-/krawczyk.html svneol=native#text/html
+/krawczyk.html -text
 /leeann_bio.html svneol=native#text/html
 /links.html -text
 /magnets.html svneol=native#text/html
