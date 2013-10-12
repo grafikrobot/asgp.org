@@ -708,7 +708,7 @@ broadsides/renay.pdf -text svneol=unset#application/pdf
 /chapbook.html -text
 /chaptext.html -text
 /charlie-nojavascript.html svneol=native#text/html
-/charlie.html svneol=native#text/html
+/charlie.html -text
 /charm.html svneol=native#text/html
 /chicago.html svneol=native#text/html
 /companion.html svneol=native#text/html
